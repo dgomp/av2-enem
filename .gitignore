@@ -1,0 +1,9 @@
+data/
+modelo_olap/
+modelo_amostra/
+__pycache__/
+*.pyc
+*.pbix
+output/
+.ipynb_checkpoints/
+.pytest_cache/
